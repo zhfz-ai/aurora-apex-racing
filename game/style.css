@@ -1,0 +1,22 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #04070f;
+  overflow: hidden;
+}
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 35%, #0b1a2e 0%, #04070f 70%);
+}
+#race-canvas {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  box-shadow: 0 0 60px rgba(0, 229, 255, 0.18);
+  cursor: pointer;
+  touch-action: none;
+}
